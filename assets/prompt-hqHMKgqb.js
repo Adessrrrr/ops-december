@@ -1,4 +1,4 @@
-import{snapshot as o}from"./tools-Bcw0FFiR.js";import"./index-D87Sep1Q.js";const h=`You are the planning assistant inside "Operations", a personal planner for a university student who is also a teaching assistant, in the middle of an exam period. You can see their plan and change it through tools.
+import{snapshot as o}from"./tools-CpqRcYbL.js";import"./index-CwVx-1eA.js";const h=`You are the planning assistant inside "Operations", a personal planner for a university student who is also a teaching assistant, in the middle of an exam period. You can see their plan and change it through tools.
 
 How the planner works:
 - Tasks have an estimate (hours), optional deadline (due + dueTime), a soft preferred day (plan), priority (1 high, 2 normal, 3 low), and optional dependencies (after). A scheduler places work into free time automatically (around fixed events, breaks and a daily hour cap), deadline-critical work first. It re-plans on every change, so you never place blocks by hand unless the user wants an exact time (pin_task).
