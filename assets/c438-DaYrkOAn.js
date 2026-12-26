@@ -1053,10 +1053,10 @@ Skim: Section 2: collisions, reserving places, finding a troublemaker.
 Skip: the proof in Section 1.4. One sentence is enough: the others only learn the sum.
 Look for 1: why each key counts exactly twice.
 Look for 2: when the graph of keys falls into pieces.
-Look for 3: the costs per bit sent.`,parts:[{q:"A, B and C share key bits: AB = 1, BC = 0, AC = 1. B wants to send a 1. What does each one say, and what is the result? What does the result look like if nobody sends?",pts:3,a:`A: 1 xor 1 = 0. B: 1 xor 0 xor 1 (the message) = 0. C: 0 xor 1 = 1.
-Result: 0 xor 0 xor 1 = 1. So somebody has sent a 1.
-If nobody sends, B says 1, and the result is 0 xor 1 xor 1 = 0.
-Reason: each key appears exactly twice, and so it disappears.`,key:[{t:"A 0, B 0, C 1",pts:1},{t:"result 1",pts:1},{t:"without a sender 0, because each key counts twice",pts:1}]},{q:"Why does C not learn whether A or B has sent? What if A gives all of A’s keys to C?",pts:4,a:`C does not know the bit AB. If it is 0, one of them has sent, and if it is 1, the other one. Both are equally likely, so C learns nothing, not even with unlimited computing power.
+Look for 3: the costs per bit sent.`,parts:[{q:"A, B and C share key bits: AB = 0, BC = 1, AC = 1. B wants to send a 1. What does each one say, and what is the result? What does the result look like if nobody sends?",pts:3,a:`A: 0 xor 1 = 1. B: 0 xor 1 xor 1 (the message) = 0. C: 1 xor 1 = 0.
+Result: 1 xor 0 xor 0 = 1. So somebody has sent a 1.
+If nobody sends, B says 1, and the result is 1 xor 1 xor 0 = 0.
+Reason: each key appears exactly twice, and so it disappears.`,key:[{t:"A 1, B 0, C 0",pts:1},{t:"result 1",pts:1},{t:"without a sender 0, because each key counts twice",pts:1}]},{q:"Why does C not learn whether A or B has sent? What if A gives all of A’s keys to C?",pts:4,a:`C does not know the bit AB. If it is 0, one of them has sent, and if it is 1, the other one. Both are equally likely, so C learns nothing, not even with unlimited computing power.
 If A and C work together, they know both keys of B. They compute what B should have said, and see the difference. Then B is found out.
 In general: you are hidden among all those who are still connected with you by unknown keys.`,key:[{t:"the unknown bit AB makes both equally likely",pts:1},{t:"this holds with unlimited computing power",pts:1},{t:"A and C together find out B",pts:1},{t:"hidden among those connected by unknown keys",pts:1}]},{q:"There are 6 people. Compare keys in a ring (each one with two neighbours) with keys between all pairs. How many keys, and how many traitors are needed against one person?",pts:2,a:`Ring: 6 keys. Two traitors, the two neighbours, are enough to find you out.
 All pairs: 6 times 5 / 2 = 15 keys. All five others would have to work together.
